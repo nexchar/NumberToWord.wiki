@@ -1,4 +1,4 @@
-`  
+
             CurrencyWordsConverter converter = new CurrencyWordsConverter(new CurrencyWordsConversionOptions()
             {
                 Culture = Culture.International,
